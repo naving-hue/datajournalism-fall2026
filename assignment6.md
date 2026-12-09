@@ -1,13 +1,19 @@
 # Navin's Assignment 5: Writing about Data
 Due Dec. 9 @ 5:30 PM
 
-NOTE: *I have chosen the option to count Assignment #6 as two assignments after responding to an email you sent me*
+*NOTE: I have chosen the option to count Assignment #6 as two assignments after responding to an email you sent me*
 
-The same requirements and grading criteria apply; no additional work is required.
+Assignment 6 To Do
+- use codex to build a repeatable Python script (.py file)
+- the file should use the sample D.C. Council bill data to programmatically Datawrapper charts
+    - Chart 1: housing
+    - Chart 2: education
+    - Chart 3: business
+- charts should show the number of bills in that category @ each legislative status
+- direct codex through prompts
+- explain what the coding script does, check results, and make good chart design choices
+- 
 
-You must email me BEFORE the Assignment 6 deadline if you want to use this option. State that you want Assignment 6 to count as two assignments. Requests received after the deadline will not qualify.
-
-The assignment
 Use Codex to build a repeatable Python script (.py file) that uses the sample D.C. Council bill data to programatically create three Datawrapper charts: one for housing, education and business. Each chart should show the number of bills in that category at each legislative status.
 
 You will direct Codex through prompts. You are not expected to write Python code yourself, and you will not use a Jupyter notebook. You are responsible for explaining what the script does, checking its results and making sound chart design decisions.
