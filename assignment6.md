@@ -1,5 +1,4 @@
-# Navin's Assignment 5: Writing about Data
-Due Dec. 9 @ 5:30 PM
+# Navin's Assignment 6: Automating charts with Codex and Datawrapper
 
 *NOTE: I have chosen the option to count Assignment #6 as two assignments after responding to an email you sent me*
 
