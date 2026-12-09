@@ -1,8 +1,7 @@
 # Navin's Assignment 5: Writing about Data
-Due Dec. 9
+Due Dec. 9 @ 5:30 PM
 
-Option to count this as two assignments
-You may choose to have Assignment 6 count as two assignments in your assignment average. The same percentage grade will be entered twice. Because it gives Assignment 6 more weight, this option could raise or lower your assignment average.
+NOTE: *I have chosen the option to count Assignment #6 as two assignments after responding to an email you sent me*
 
 The same requirements and grading criteria apply; no additional work is required.
 
