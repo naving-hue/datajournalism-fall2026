@@ -8,7 +8,7 @@
 
 This is my API Key: z9UAky1fobSRV6fncYWaOequ9Hop7VyejdrngbkeoIRL2LE2oYOU98yAsa9jVYpO 
 
-I did not share this key with Codex or in the python code that it wrote. This is the first time I am pasting it other than when I used it in my terminal to allow Codex to make the edits I wanted on my drafted charts.
+I did not share this key with Codex or in the python code that it wrote. This is the first time I am pasting it other than when I used it in my terminal to allow Codex to make the edits I wanted on my drafted charts. I am including it here just in case but I know that it is useless to you because you will have your own API key. I just wanted everything to be in one place.
 
 ## Part 2 - Flowchart + Assignment Description
 
