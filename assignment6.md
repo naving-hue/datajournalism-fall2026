@@ -4,60 +4,36 @@
 
 [Sample D.C. Council Bill Data](https://github.com/shmcminn/au-datajour-fall26/blob/master/class12/bill_categories_sample.csv)
 
-What to turn in
-Upload these to your assignment repository:
-- assignment6.py: Your final working Python script. It should request the API key at runtime.
-- assignment6.md: Include links to all three published Datawrapper charts; your flow chart (can be an image or markdown); your three independent count checks from section 4.
-
 ## Part 1 - Read the Guide + Set Up Datawrapper API
 
 This is my API Key: z9UAky1fobSRV6fncYWaOequ9Hop7VyejdrngbkeoIRL2LE2oYOU98yAsa9jVYpO 
 
 I did not share this key with Codex or in the python code that it wrote. This is the first time I am pasting it other than when I used it in my terminal to allow Codex to make the edits I wanted on my drafted charts.
 
-TO DO (write)
-- explain what the coding script does, check results, and make good chart design choices
-
 ## Part 2 - Sketch the process before asking Codex to build it
 
-to sketch:
-- Draw a first version of a flowchart showing how you think the tool should work.
-- Pen and paper may be easiest, or you can write it in markdown. Use it to organize your prompts.
-- After the script works, revise the drawing to show what it actually does; submit that final version.
+[Navin’s Flowchart Assignment 6.pdf](https://github.com/user-attachments/files/36136129/Navin.s.Flowchart.Assignment.6.pdf)
 
-The flowchart needs to explain more than “data → API → charts.” At minimum, show:
-- The input file and what information it includes.
-- How it decides which bills belong in each chart.
-- How individual bill records become counts by status.
-- Which steps repeat for housing, education and business. Indicate that these are repeating sections, rather than drawing three unrelated workflows.
-- What data and design settings get sent to Datawrapper, and where the API key is used.
+In the above flowchart, I describe the process, post revision, that I took to complete the assignment. Initially, you must make sure Codex installs uv for you along with providing it with access to both uv & the Mac Terminal. Along with this you ask Codex to install Python 3.12 so it can write the code.
 
+After preparing your Codex, you must give it "context" to work with for the assignment. This, for me, included the link to the Palewire article on Datawrapper & Python. Along with this I specified that Codex should NOT download Jupyter or create an ".ipynb file" as per the instructions. I also created a Datawrapper account and made an API, so that Codex could utilize the Datawrapper resource to create code that would automate the making of a publishable chart. With this info given, Codex will create the Python code that, when run in the terminal, will take me to the first drafts of each of the 3 charts. 
 
-3. Build the script through Codex prompts
+After this, I made sure that the code actually worked and I asked Codex for a command I could enter in my Terminal that would eventually spit out the 3 links to the charts. After receiving the code, I pasted it into my Terminal and hit enter. This, then, would access the files on my local machine, using the written Python, and would use Datawrapper to create the 3 charts. After creating the charts, Codex's code would grab the links and paste them on my Terminal after I entered the API Key.
+
+After confirming that this worked, I went through a revision process where I would ask Codex to make changes to the charts, it would edit the code and then output another prompt I could put in my Terminal. Then I would follow the same steps of entering my API Key, copying the given links and reviewing the 3 charts. After adding headlines, descriptions, credits and notes to the charts, I was satisfied with the results. I then asked Codex to publish the 3 charts and then accessed the links through the same method as before. This time though, the links were completed charts available online.
+
+After all of this, I did the fact-checking portion of the assignment by opening the CSV file in Excel. There, I chose a method, which I detail near the bottom of this page, of checking if the chart data was correct and I found that it was.
+
+## Part 3 - Build the script through Codex prompts
+
+The python code that Codex wrote for this is in the assignment6.py which is uploaded in my assignment repository.
+
 Prompt Codex to generate a Python script (py file) that takes the sample data and makes 3 charts (1 for housing, 1 for education, 1 for business) via the Datawrapper API. The charts should show the number of bills by status, like our in-class example.
-
 I should be able to put your script and the supplied CSV in the same folder, run uv run assignment6.py from that folder in the terminal, and enter my own API key at the prompt. If this does not work, you will not receive full points for this assignment.
 
-Chart requirements
-Use a consistent status order across the three charts:
-- New
-- Under Council Review
-- Enacted
-- Under Congressional Review
-- Official Law
+## Part 4 - Check the chart counts
 
-Each chart must have:
-- An appropriate chart type and readable labels.
-- A clear headline and a description of what is being counted.
-- Your name in the byline and a source credit to D.C. Council.=
-- A note explaining that the categories can overlap.
-- Write your own headlines, descriptions and notes, then ask Codex to apply them via the Python script.
-
-Your script can create new charts each time you run it or update the existing charts. Tell Codex which you want when creating the Python script.
-
-Once you're happy with your charts, ask Codex to publish your charts so the links can be viewed without signing into your account. Keep the published versions consistent with your final script -- you should not be making changes to the charts in the web browser.
-
-## Part 4 Check the chart counts
+Here is the link to the excel sheet that has my counts: [Chart Counts](https://american0-my.sharepoint.com/:x:/g/personal/ng3757a_american_edu/IQBIBlYKUHp3So13BK7MdWPaAbEwTqB0wjJsg3QNKrMaxuE?e=ZsNvdm)
 
 For the chart count checking, I decided to open the Sample D.C. Council Bill Data in Excel. From there I was shown 5 columns: Legislation, Status, Housing, Education and Business. The method I chose to confirm that the chart number counts matched the data in the file used Copy, Paste, Cut, Pivot Tables (Sums & Rows). 
 
@@ -93,3 +69,11 @@ All results above match the results that I have on each Chart meaning that the d
 
 ## AI use
 My disclosure: I used OpenAI's Codex to write and edit portions of this assignment.
+
+What to turn in
+Upload these to your assignment repository:
+- assignment6.py: Your final working Python script. It should request the API key at runtime.
+- assignment6.md: Include links to all three published Datawrapper charts; your flow chart (can be an image or markdown); your three independent count checks from section 4.
+
+
+
