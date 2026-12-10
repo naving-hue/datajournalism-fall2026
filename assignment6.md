@@ -29,9 +29,13 @@ After all of this, I did the fact-checking portion of the assignment by opening 
 The python code that Codex wrote for this is in the assignment6.py which is uploaded in my assignment repository.
 
 The links to each chart are below:
+
 [Housing Chart](https://datawrapper.dwcdn.net/uNnRn/1/) 
+
 [Education Chart](https://datawrapper.dwcdn.net/fn00j/1/) 
+
 [Business Chart](https://datawrapper.dwcdn.net/NHOqj/1/) 
+
 
 Prompt Codex to generate a Python script (py file) that takes the sample data and makes 3 charts (1 for housing, 1 for education, 1 for business) via the Datawrapper API. The charts should show the number of bills by status, like our in-class example.
 I should be able to put your script and the supplied CSV in the same folder, run uv run assignment6.py from that folder in the terminal, and enter my own API key at the prompt. If this does not work, you will not receive full points for this assignment.
