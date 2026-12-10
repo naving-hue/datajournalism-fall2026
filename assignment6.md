@@ -10,7 +10,7 @@ This is my API Key: z9UAky1fobSRV6fncYWaOequ9Hop7VyejdrngbkeoIRL2LE2oYOU98yAsa9j
 
 I did not share this key with Codex or in the python code that it wrote. This is the first time I am pasting it other than when I used it in my terminal to allow Codex to make the edits I wanted on my drafted charts.
 
-## Part 2 - Sketch the process before asking Codex to build it
+## Part 2 - Flowchart + Assignment Description
 
 [Navin’s Flowchart Assignment 6.pdf](https://github.com/user-attachments/files/36136129/Navin.s.Flowchart.Assignment.6.pdf)
 
@@ -24,7 +24,7 @@ After confirming that this worked, I went through a revision process where I wou
 
 After all of this, I did the fact-checking portion of the assignment by opening the CSV file in Excel. There, I chose a method, which I detail near the bottom of this page, of checking if the chart data was correct and I found that it was.
 
-## Part 3 - Build the script through Codex prompts
+## Part 3 - Codex's Python Script + Final Charts
 
 The links to the finalized published versions of each chart are below:
 
@@ -41,7 +41,7 @@ With uv installed, the run command is: "uv run assignment6.py"
 The first run creates and publishes the three charts under the account associated with the token entered. It saves chart IDs beside the script so later runs update those charts.
 
 
-## Part 4 - Check the chart counts
+## Part 4 - Chart Count Check
 
 Here is the link to the excel sheet that has my counts: [Chart Counts](https://american0-my.sharepoint.com/:x:/g/personal/ng3757a_american_edu/IQBIBlYKUHp3So13BK7MdWPaAbEwTqB0wjJsg3QNKrMaxuE?e=ZsNvdm)
 
@@ -78,5 +78,5 @@ __*Withdrawn is excluded from Housing, Education & Business due to the assignmen
 All results above match the results that I have on each Chart meaning that the data was accurately transferred.
 
 ## AI use
-My disclosure: I used OpenAI's Codex to write and edit portions of this assignment.
+My disclosure: I used OpenAI's Codex (Version Luna [Medium]) to write and edit portions of this assignment.
 
