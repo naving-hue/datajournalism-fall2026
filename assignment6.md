@@ -36,10 +36,6 @@ The links to each chart are below:
 
 [Business Chart](https://datawrapper.dwcdn.net/NHOqj/1/) 
 
-
-Prompt Codex to generate a Python script (py file) that takes the sample data and makes 3 charts (1 for housing, 1 for education, 1 for business) via the Datawrapper API. The charts should show the number of bills by status, like our in-class example.
-I should be able to put your script and the supplied CSV in the same folder, run uv run assignment6.py from that folder in the terminal, and enter my own API key at the prompt. If this does not work, you will not receive full points for this assignment.
-
 ## Part 4 - Check the chart counts
 
 Here is the link to the excel sheet that has my counts: [Chart Counts](https://american0-my.sharepoint.com/:x:/g/personal/ng3757a_american_edu/IQBIBlYKUHp3So13BK7MdWPaAbEwTqB0wjJsg3QNKrMaxuE?e=ZsNvdm)
@@ -78,11 +74,4 @@ All results above match the results that I have on each Chart meaning that the d
 
 ## AI use
 My disclosure: I used OpenAI's Codex to write and edit portions of this assignment.
-
-What to turn in
-Upload these to your assignment repository:
-- assignment6.py: Your final working Python script. It should request the API key at runtime.
-- assignment6.md: Include links to all three published Datawrapper charts; your flow chart (can be an image or markdown); your three independent count checks from section 4.
-
-
 
