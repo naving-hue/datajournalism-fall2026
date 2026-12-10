@@ -26,15 +26,18 @@ After all of this, I did the fact-checking portion of the assignment by opening 
 
 ## Part 3 - Build the script through Codex prompts
 
-The python code that Codex wrote for this is in the assignment6.py which is uploaded in my assignment repository.
-
-The links to each chart are below:
+The links to the finalized published versions of each chart are below:
 
 [Housing Chart](https://datawrapper.dwcdn.net/uNnRn/1/) 
 
 [Education Chart](https://datawrapper.dwcdn.net/fn00j/1/) 
 
 [Business Chart](https://datawrapper.dwcdn.net/NHOqj/1/) 
+
+The python code that Codex wrote for this is in the assignment6.py which is uploaded in my assignment repository. The CSV that you use to run the code and uv should be the CSV that I used called "bill_categories_sample.csv"
+
+With uv installed, the run command is: "uv run assignment6.py"
+
 
 ## Part 4 - Check the chart counts
 
