@@ -3,6 +3,11 @@
 *NOTE: I have chosen the option to count Assignment #6 as two assignments after responding to an email you sent me*
 
 Assignment 6 To Do
+Upload these to your assignment repository:
+
+assignment6.py: Your final working Python script. It should request the API key at runtime.
+assignment6.md: Include links to all three published Datawrapper charts; your flow chart (can be an image or markdown); your three independent count checks from section 4.
+
 - use codex to build a repeatable Python script (.py file)
 - the file should use the sample D.C. Council bill data to programmatically Datawrapper charts
     - Chart 1: housing
