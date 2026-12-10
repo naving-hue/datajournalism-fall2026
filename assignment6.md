@@ -1,32 +1,28 @@
-# Navin's Assignment 6: Automating charts with Codex and Datawrapper
+<img width="169" height="97" alt="image" src="https://github.com/user-attachments/assets/4abb25c1-1779-4c5d-b807-81f8fb298665" /># Navin's Assignment 6: Automating charts with Codex and Datawrapper
 
 *NOTE: I have chosen the option to count Assignment #6 as two assignments after responding to an email you sent me*
 
 [Sample D.C. Council Bill Data](https://github.com/shmcminn/au-datajour-fall26/blob/master/class12/bill_categories_sample.csv)
 
-
-Assignment 6 To Do
+What to turn in
 Upload these to your assignment repository:
+- assignment6.py: Your final working Python script. It should request the API key at runtime.
+- assignment6.md: Include links to all three published Datawrapper charts; your flow chart (can be an image or markdown); your three independent count checks from section 4.
 
-assignment6.py: Your final working Python script. It should request the API key at runtime.
-assignment6.md: Include links to all three published Datawrapper charts; your flow chart (can be an image or markdown); your three independent count checks from section 4.
+## Part 1 - Read the Guide + Set Up Datawrapper API
 
-- use codex to build a repeatable Python script (.py file)
-- the file should use the sample D.C. Council bill data to programmatically Datawrapper charts
-    - Chart 1: housing
-    - Chart 2: education
-    - Chart 3: business
-- charts should show the number of bills in that category @ each legislative status
-- direct codex through prompts
+This is my API Key: z9UAky1fobSRV6fncYWaOequ9Hop7VyejdrngbkeoIRL2LE2oYOU98yAsa9jVYpO 
+
+I did not share this key with Codex or in the python code that it wrote. This is the first time I am pasting it other than when I used it in the terminal to allow Codex to make the edits I wanted on my drafted charts.
+
+To write
 - explain what the coding script does, check results, and make good chart design choices
 
-
-Treat your API key like a password. Do not paste it into a Codex conversation or include it in your Python code. Ask Codex to make the script request the key through a terminal input prompt when it runs, with the characters visible as you enter them. Paste the key at that prompt and press Enter. The script should use the key without saving it in a file.
-
 2. Sketch the process before asking Codex to build it
-Draw a first version of a flowchart showing how you think the tool should work. Pen and paper may be easiest, or you can write it in markdown. Use it to organize your prompts. After the script works, revise the drawing to show what it actually does; submit that final version.
-
-You can use this as an example of a data pipeline flow chart: Example from class
+to sketch:
+- Draw a first version of a flowchart showing how you think the tool should work.
+- Pen and paper may be easiest, or you can write it in markdown. Use it to organize your prompts.
+- After the script works, revise the drawing to show what it actually does; submit that final version.
 
 The flowchart needs to explain more than “data → API → charts.” At minimum, show:
 - The input file and what information it includes.
@@ -39,8 +35,6 @@ The flowchart needs to explain more than “data → API → charts.” At minim
 3. Build the script through Codex prompts
 Prompt Codex to generate a Python script (py file) that takes the sample data and makes 3 charts (1 for housing, 1 for education, 1 for business) via the Datawrapper API. The charts should show the number of bills by status, like our in-class example.
 
-Run the finished script yourself in the Terminal app.
-
 I should be able to put your script and the supplied CSV in the same folder, run uv run assignment6.py from that folder in the terminal, and enter my own API key at the prompt. If this does not work, you will not receive full points for this assignment.
 
 Chart requirements
@@ -50,10 +44,6 @@ Use a consistent status order across the three charts:
 - Enacted
 - Under Congressional Review
 - Official Law
-
-Do not show withdrawn bills. Include statuses with zero bills so readers can compare the charts consistently.
-
-You must use Codex to change the script and apply your design changes through the API. This is so the submitted script reproduces the design of the charts you submit. Changes made only by clicking in the Datawrapper editor will not accomplish that.
 
 Each chart must have:
 - An appropriate chart type and readable labels.
@@ -66,24 +56,39 @@ Your script can create new charts each time you run it or update the existing ch
 
 Once you're happy with your charts, ask Codex to publish your charts so the links can be viewed without signing into your account. Keep the published versions consistent with your final script -- you should not be making changes to the charts in the web browser.
 
-4. Check the chart counts
-Use Excel or another independent method to verify one status count in each category against the supplied CSV: one housing count, one education count and one business count. In your Markdown submission, identify the category and status you checked, explain how you checked it (ie pivot tables, filtering, etc.) and report both your independent count and the chart's count. (If you identify any errors through this check, fix them before submitting the assignment.)
+## Part 4 Check the chart counts
 
-What to turn in
-Upload these to your assignment repository:
-- assignment6.py: Your final working Python script. It should request the API key at runtime.
-- assignment6.md: Include links to all three published Datawrapper charts; your flow chart (can be an image or markdown); your three independent count checks from section 4.
+For the chart count checking, I decided to open the Sample D.C. Council Bill Data in Excel. From there I was shown 5 columns: Legislation, Status, Housing, Education and Business. The method I chose to confirm that the chart number counts matched the data in the file used Copy, Paste, Cut, Pivot Tables (Sums & Rows). 
 
-AI use
+Before creating the Pivot Tables, I ran into the issue of selecting columns that were not adjacent to each other. I knew there was most likely a more-efficient way of selecting data without the condition that the data was next to other data, but I couldn't figure it out. To get around this though, I copied or cut each of the three categories (housing, education & business) and made a duplicate adjacent to it. Then I added another Status column. I made three different tabs, one for each Pivot Table, and set the Status column as the "Row" tab, the first category column above Status under the "Row" tab, and then the second category column under the "Sum" tab. Placing the Status under "Row" would make it so that the 6 options for Status (Enacted, New, Official Law, Under Congressional Review, Under Council Review & Withdrawn) would make up each row. Placing the first category column under "Row" would differentiate the data by TRUE and FALSE values. The second category column (the copy) being under "Sum" made it so that the actual count of that category's values was apparent. Then, I just needed to count up the TRUE values and disregard the FALSE values.
+
+The following results were confirmed between the file data and the charts Codex created:
+
+Housing
+- Enacted - Number of Cases: 2
+- Official Law - Number of Cases: 20
+- Under Council Review - Number of Cases: 68
+
+*Under Congressional Review & New are excluded from Housing due to having no values on the spreadsheet = 0 Cases*
+
+Education
+- Enacted - Number of Cases: 2
+- Official Law - Number of Cases: 17
+- Under Council Review - Number of Cases: 40
+
+*New & Under Congressional Review are excluded from Education due to having no values on the spreadsheet = 0 Cases*
+
+Business
+- Enacted - Number of Cases: 1
+- Official Law - Number of Cases: 29
+- Under Congressional Review - Number of Cases: 3
+- Under Council Review - Number of Cases: 90
+
+*New is excluded from Business due to having no values on the spreadsheet = 0 Cases*
+
+__*Withdrawn is excluded from Housing, Education & Business due to the assignment guidelines stating to not include Withdrawn Cases in the chart.*__
+
+All results above match the results that I have on each Chart meaning that the data was accurately transferred.
+
+## AI use
 My disclosure: I used OpenAI's Codex to write and edit portions of this assignment.
-
-The following should represent your own writing and thought process: 
-- Do not use AI to write your headlines, descriptions, notes or other chart text; create your flowchart; or write your explanations of the independent count checks.
-- For the chart text you write, you should provide it to Codex and ask it to apply that text to the Datawrapper charts via the Python script.
-
-How this will be graded
-I will attempt to run your script with my API key; look at the charts it creates to see if they match yours; and check if the data in the charts is accurate. I will grade via the following rubric:
-
-Script: Reads the supplied data, calculates the correct counts and creates all three charts through the API with the submitted design. Runs with uv run assignment6.py from the folder containing the script and supplied CSV, and requests the API key as directed.
-Chart design, labeling and accuracy: Readable charts with appropriate headlines, descriptions, sources, notes and consistent comparisons. Your markdown file includes three independent count checks with correct results and a clear explanation of the checking method.
-Flowchart and reasoning: Accurately explains the input, category selection, counting, repetition, data and design settings sent to Datawrapper, and use of the API key, with clear evidence that you understand the process
