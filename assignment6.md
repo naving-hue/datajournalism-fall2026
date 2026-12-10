@@ -1,4 +1,4 @@
-<img width="169" height="97" alt="image" src="https://github.com/user-attachments/assets/4abb25c1-1779-4c5d-b807-81f8fb298665" /># Navin's Assignment 6: Automating charts with Codex and Datawrapper
+# Navin's Assignment 6: Automating charts with Codex and Datawrapper
 
 *NOTE: I have chosen the option to count Assignment #6 as two assignments after responding to an email you sent me*
 
