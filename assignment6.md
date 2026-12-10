@@ -78,5 +78,5 @@ __*Withdrawn is excluded from Housing, Education & Business due to the assignmen
 All results above match the results that I have on each Chart meaning that the data was accurately transferred.
 
 ## AI use
-My disclosure: I used OpenAI's Codex (Version Luna [Medium]) to write and edit portions of this assignment.
+My disclosure: I used OpenAI's Codex (Version 6 Luna [Medium Effort]) to write and edit portions of this assignment.
 
