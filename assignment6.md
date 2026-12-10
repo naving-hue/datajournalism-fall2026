@@ -2,6 +2,9 @@
 
 *NOTE: I have chosen the option to count Assignment #6 as two assignments after responding to an email you sent me*
 
+(Sample D.C. Council Bill Data)[https://github.com/shmcminn/au-datajour-fall26/blob/master/class12/bill_categories_sample.csv]
+
+
 Assignment 6 To Do
 Upload these to your assignment repository:
 
