@@ -38,6 +38,8 @@ The python code that Codex wrote for this is in the assignment6.py which is uplo
 
 With uv installed, the run command is: "uv run assignment6.py"
 
+The first run creates and publishes the three charts under the account associated with the token entered. It saves chart IDs beside the script so later runs update those charts.
+
 
 ## Part 4 - Check the chart counts
 
