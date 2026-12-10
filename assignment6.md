@@ -13,12 +13,13 @@ Upload these to your assignment repository:
 
 This is my API Key: z9UAky1fobSRV6fncYWaOequ9Hop7VyejdrngbkeoIRL2LE2oYOU98yAsa9jVYpO 
 
-I did not share this key with Codex or in the python code that it wrote. This is the first time I am pasting it other than when I used it in the terminal to allow Codex to make the edits I wanted on my drafted charts.
+I did not share this key with Codex or in the python code that it wrote. This is the first time I am pasting it other than when I used it in my terminal to allow Codex to make the edits I wanted on my drafted charts.
 
-To write
+TO DO (write)
 - explain what the coding script does, check results, and make good chart design choices
 
-2. Sketch the process before asking Codex to build it
+## Part 2 - Sketch the process before asking Codex to build it
+
 to sketch:
 - Draw a first version of a flowchart showing how you think the tool should work.
 - Pen and paper may be easiest, or you can write it in markdown. Use it to organize your prompts.
@@ -64,21 +65,21 @@ Before creating the Pivot Tables, I ran into the issue of selecting columns that
 
 The following results were confirmed between the file data and the charts Codex created:
 
-Housing
+__Housing__
 - Enacted - Number of Cases: 2
 - Official Law - Number of Cases: 20
 - Under Council Review - Number of Cases: 68
 
 *Under Congressional Review & New are excluded from Housing due to having no values on the spreadsheet = 0 Cases*
 
-Education
+__Education__
 - Enacted - Number of Cases: 2
 - Official Law - Number of Cases: 17
 - Under Council Review - Number of Cases: 40
 
 *New & Under Congressional Review are excluded from Education due to having no values on the spreadsheet = 0 Cases*
 
-Business
+__Business__
 - Enacted - Number of Cases: 1
 - Official Law - Number of Cases: 29
 - Under Congressional Review - Number of Cases: 3
